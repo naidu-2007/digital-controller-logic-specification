@@ -19,23 +19,34 @@ The objective is to define the functional behaviour of the digital controller, d
 
 ## 3. Input and Output Signals
 
-| Signal | Description |
-|---|---|
-| reset | Active-high reset input |
-| enable | Controller enable input |
-| input_a | First logical input |
-| input_b | Second logical input |
-| output_y | Single-bit controller output |
+- **reset:** Active-high reset input.
+- **enable:** Controller enable input.
+- **input_a:** First logical input.
+- **input_b:** Second logical input.
+- **output_y:** Single-bit controller output.
 
-All signals use binary values (0 and 1).
+## 4. Boolean Function Derivation
 
-## 4. Logic Specification
+The Boolean function was derived by examining the output combinations in the supplied practice dataset.
 
-The controller produces an active output only when reset is LOW and Enable, Input A and Input B are all HIGH.
+Only one input combination produces a HIGH output:
 
-Boolean expression:
+- Reset = 0
+- Enable = 1
+- Input A = 1
+- Input B = 1
 
-**Y = NOT(R) AND E AND A AND B**
+Using the canonical Sum of Minterms method, the function is represented as:
+
+**Y = Σm(7)**
+
+Expanding the corresponding minterm gives:
+
+**Y = R' · E · A · B**
+
+Since only one combination activates the output, this expression is already in its simplified form.
+
+The resulting logic consists of an inversion of the reset signal followed by an AND operation involving the four required conditions.
 
 ## 5. Design Assumptions
 
