@@ -1,4 +1,4 @@
-# Digital Controller – Logic Specification
+# TASK-1 – Logic Specification
 
 **Project:** Simulated Digital Controller  
 **Internship:** VLSI Design Internship  
