@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted,Accepted,PASS,task2-input-validation.png
+T02,Missing input_a,Rejected,Rejected,PASS,task2-input-validation.png
+T03,Invalid input_a value 2,Rejected,Rejected,PASS,task2-input-validation.png
